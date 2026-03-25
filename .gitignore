@@ -1,0 +1,22 @@
+# Build folders
+Debug/
+Release/
+
+# STM32CubeIDE
+.settings/
+.metadata/
+
+# Eclipse
+.project
+.cproject
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
